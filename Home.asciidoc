@@ -3,3 +3,10 @@ Welcome to the Toetsapplicatie wiki!
 
 
 = Hallo
+
+|---
+|example |page
+
+|1 | test
+
+|---
