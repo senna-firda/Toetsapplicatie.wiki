@@ -7,10 +7,10 @@ Welcome to the Toetsapplicatie wiki!
 |===
 | example | page
 
-| { voorbeeld }
+| {voorbeeld}
 |
 
 |
-| { voorbeeld }
+| {voorbeeld}
 
 |===
