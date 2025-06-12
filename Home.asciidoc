@@ -4,9 +4,10 @@ Welcome to the Toetsapplicatie wiki!
 
 = Hallo
 
-|---
-|example |page
+|===
+| example | page
 
-|1 | test
+| 1 
+| test
 
-|---
+|===
