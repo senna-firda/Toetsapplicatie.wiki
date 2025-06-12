@@ -1,6 +1,6 @@
 Welcome to the Toetsapplicatie wiki!
 
-:voorbeeld: TEST
+:voorbeeld: kaas
 
 = Hallo
 
